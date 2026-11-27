@@ -1,1 +1,3 @@
-# Chat_Bot_Langchain
+# Chatbot Langchain
+
+A chatbot built with LangChain.
