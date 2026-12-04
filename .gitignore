@@ -1,4 +1,20 @@
+# Virtual environment
 .venv/
+venv/
+
+# Environment variables and secrets
 .env
+.env.*
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Jupyter
 .ipynb_checkpoints/
+
+# PDF source documents
+data/*.pdf
+
+# Vector databases
+chroma_db/
